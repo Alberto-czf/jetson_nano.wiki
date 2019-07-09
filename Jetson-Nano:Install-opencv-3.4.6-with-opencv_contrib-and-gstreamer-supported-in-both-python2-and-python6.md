@@ -40,3 +40,4 @@ Then,open the file ***/etc/fstab***,eg:`sudo vim /etc/fstab`. Add the following 
 Waiting...
 Finished.
 
+If you are unfortunate(You get errors when you run the cmake),you can remove ***build*** file and recreate it and do the cmake again! 
