@@ -9,7 +9,7 @@ After you wrote image(Jetson Nano Development Kit SD Card Image) to the microSD 
 
 >$ cd ${HOME}/project
 
->$ git clone https://github.com/jkjung-avt/jetson_nano.git
+>$ git clone https://github.com/Alberto-czf/jetson_nano.git
 
 >$ cd jetson_nano/
 
@@ -27,5 +27,16 @@ Then,open the file ***/etc/fstab***,eg:`sudo vim /etc/fstab`. Add the following 
 
 >/mnt/8GB.swap  none  swap  sw 0  0
 
+3. reboot the system to take these effect.
 
+> $ sudo reboot
+
+4. install all things using the shell script.
+
+>$ cd ${HOME}/project/jetson_nano
+
+>$ sudo ./install_opencv-3.4.6.sh
+
+Waiting...
+Finished.
 
